@@ -1,3 +1,5 @@
+# carvac-dv for mitosis
+
 # ZMK for the Framework Control Board
 
 This is a minimal ZMK configuration for the Control Board from Framework's wireless keyboard, which uses an nRF54LM20A chip. It builds Framework's own board definition with ZMK's additions, and includes a shield for a key matrix wired to the board's header, a starter keymap, and support for USB, battery charging, the status LED and the wired/Bluetooth switch. It also has CI and local builds that sign the firmware so Framework's bootloader, MCUboot, will accept it.
