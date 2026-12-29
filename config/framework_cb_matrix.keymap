@@ -67,6 +67,11 @@
 #define NXT C_NEXT
 #define STP C_STOP
 
+#define BT0 BT_SEL_0
+#define BT1 BT_SEL_1
+#define BT2 BT_SEL_2
+#define BT3 BT_SEL_3
+
         fn_layer { // layer 2
             display-name = "Fn";
             bindings = <
