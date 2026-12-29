@@ -9,15 +9,13 @@
 / {
     // A chosen zmk,matrix-transform would disconnect the matrix input
     chosen {
-	/delete-property/ zmk,matrix-input;
-        zmk,kscan = &kscan0;
+        zmk,matrix-input = &matrix;
         zmk,physical-layout = &default_layout;
     };
 
     default_layout: default_layout {
         compatible = "zmk,physical-layout";
         display-name = "Header matrix";
-	kscan = <&kscan0>;
         transform = <&default_transform>;
         keys
             = <&key_physical_attrs 100 100    0   0 0 0 0>
@@ -180,8 +178,8 @@
         >;
     };
 
-    kscan0: kscan {
-        compatible = "zmk,kscan-gpio-matrix";
+    matrix: matrix {
+        compatible = "zmk,input-gpio-matrix";
         wakeup-source;
         diode-direction = "col2row";
 
