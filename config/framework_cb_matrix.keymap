@@ -17,6 +17,7 @@
 //layer definitions
 #define NUM 1
 #define FUN 2
+#define BLT 3
 
 / {
     keymap {
@@ -44,7 +45,7 @@
                 &kp TAB   &trans    &trans    &kp MINUS &kp EQUAL &kp RBKT  &kp KAST  &kp KPLUS &kp KMINU &kp LBKT
                 &kp N1    &kp N2    &kp N3    &kp N4    &kp N5    &kp N6    &kp N7    &kp N8    &kp N9    &kp N0
                 &kp F1    &kp F2    &kp F3    &kp F4    &kp F5    &kp F6    &kp F7    &kp F8    &kp F9    &kp F10 
-                &none     &kp F11   &kp F12   &trans    &trans    &trans    &trans    &trans    &trans    &none
+                &none     &kp F11   &kp F12   &trans    &trans    &trans    &trans    &trans    &mo BLT   &none
                 &none     &trans    &trans    &trans    &trans    &trans    &trans    &trans    &trans    &none
             >;
         };
@@ -67,11 +68,6 @@
 #define NXT C_NEXT
 #define STP C_STOP
 
-#define BT0 BT_SEL_0
-#define BT1 BT_SEL_1
-#define BT2 BT_SEL_2
-#define BT3 BT_SEL_3
-
         fn_layer { // layer 2
             display-name = "Fn";
             bindings = <
@@ -80,6 +76,25 @@
                 &kp K_APP &kp PRE   &kp PLP   &kp STP   &kp NXT   &trans    &kp BSPC  &kp DEL   &kp INS   &kp BSLH 
                 &none     &kp VU    &trans    &trans    &trans    &trans    &trans    &kp PG_UP &trans    &none
                 &none     &kp VD    &trans    &trans    &trans    &trans    &kp HOME  &kp PG_DN &kp END   &none
+            >;
+        };
+
+// profiles
+#define BT0 BT_SEL_0
+#define BT1 BT_SEL_1
+#define BT2 BT_SEL_2
+#define BT3 BT_SEL_3
+// clear current profile and try to pair
+#define BCL BT_CLR
+
+        bt_layer { // layer 3 for bluetooth. disables everything else
+            display-name = "BT";
+            bindings = <
+                &none     &none     &none     &none     &none     &none     &none     &none     &none     &none
+                &bt BT0   &bt BT1   &bt BT2   &bt BT3   &none     &none     &bt BCL   &none     &none     &none
+                &none     &none     &none     &none     &none     &none     &none     &none     &none     &none
+                &none     &none     &none     &none     &none     &none     &none     &none     &none     &none
+                &none     &none     &none     &none     &none     &none     &none     &none     &none     &none
             >;
         };
     };
