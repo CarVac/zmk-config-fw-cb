@@ -11,7 +11,7 @@
 
 //mouse emulation
 #define ZMK_POINTING_DEFAULT_MOVE_VAL 600 // default 600
-#define ZMK_POINTING_DEFAULT_SCRL_VAL 10 // default 10
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 600 // default 10, use 600 for fast scrolling?
 #include <dt-bindings/zmk/pointing.h>
 
 //layer definitions
