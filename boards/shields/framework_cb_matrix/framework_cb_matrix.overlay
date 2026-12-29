@@ -9,6 +9,7 @@
 / {
     // A chosen zmk,matrix-transform would disconnect the matrix input
     chosen {
+	/delete-property/ zmk,matrix-input;
         zmk,kscan = &kscan0;
         zmk,physical-layout = &default_layout;
     };
